@@ -1,25 +1,20 @@
-require'nvim-treesitter.configs'.setup {
-    ensure_installed = {
-        "bash",
-        "dockerfile",
-        "git_rebase",
-        "gitattributes",
-        "gitignore",
-        "javascript",
-        "json",
-        "lua",
-        "python",
-        "rust",
-        "sql",
-        "ssh_config",
-        "tsx",
-        "typescript",
-        "vim",
-        "yaml",
-    },
-    highlight = {
-        enable = true,
-    },
+require'nvim-treesitter'.install {
+    "bash",
+    "dockerfile",
+    "git_rebase",
+    "gitattributes",
+    "gitignore",
+    "javascript",
+    "json",
+    "lua",
+    "python",
+    "rust",
+    "sql",
+    "ssh_config",
+    "tsx",
+    "typescript",
+    "vim",
+    "yaml",
 }
 
 vim.opt.foldlevelstart = 50

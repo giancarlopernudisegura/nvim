@@ -20,7 +20,12 @@ return {
             require'overseer'.setup()
         end
     },
-    { 'nvim-treesitter/nvim-treesitter' },
+    {
+        'nvim-treesitter/nvim-treesitter',
+        lazy = false,
+        build = ':TSUpdate',
+        branch = 'main',
+    },
     {
         'folke/trouble.nvim',
         opts = {},

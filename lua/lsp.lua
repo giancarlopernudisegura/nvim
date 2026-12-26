@@ -88,6 +88,15 @@ local langs = {
       }
     },
   },
+  rust_analyzer = {
+    settings = {
+      ['rust-analyzer'] = {
+        diagnostics = {
+          enable = false,
+        },
+      },
+    },
+  },
 }
 
 for lang, opts in pairs(langs) do
